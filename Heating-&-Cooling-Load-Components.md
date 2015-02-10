@@ -38,7 +38,7 @@ The process for deriving residential and commercial thermal load components from
 
 2.)	Translate PDF table information to Excel:
 
-* Results in supporting ‘Res_TLoads_Base.csv’ and ‘Com_TLoads_Base.csv’ files uploaded to Github.
+* Results in supporting ‘Res_TLoads_Base.csv’ and ‘Com_TLoads_Base.csv’ files uploaded to GitHub.
 
 3.)	Condense .csv tables into final set of thermal load component data using an R script:
 
