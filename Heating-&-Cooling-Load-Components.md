@@ -9,7 +9,7 @@ This post focuses on the evaluation of demand side measures for the heating and 
 While the energy use part of this calculation is easily drawn from the U.S. Energy Information Administration (EIA) [Annual Energy Outlook (AEO)](http://www.eia.gov/forecasts/aeo/index.cfm), establishing heating and cooling load component values for a range of building types and geographical regions is less straightforward.  To improve the transparency of this process, the section below outlines the steps that were used to derive a new set of thermal load components for each of the AEO residential and commercial building types, across all nine U.S. census regions.  This approach has ultimately yielded two .txt files, ‘Res_TLoads_Final’ and ‘Com_TLoads_Final’, which have been uploaded to the GitHub repository along with supporting files.  
 
 # Deriving Heating & Cooling Load Components: 
-Thermal load components data are drawn in large part from two 1999 simulation studies of residential and commercial buildings by Huang, Hanford, and Yang (1999a) and Huang and Franconi (1999b), respectively.  The residential study uses parametric computer simulations of 112 single-family and 63 multi-family residential building prototypes to quantify the contributions of building components such as roofs, walls, windows, infiltration, outside air, lighting, equipment, and people to the aggregate heating and cooling loads in U.S. residential buildings; the commercial study does the same for aggregate commercial heating and cooling loads using computer simulations of 120 commercial building prototypes.
+Thermal load components data are drawn in large part from two 1999 simulation studies of residential and commercial buildings by Huang, Hanford, and Yang (1999) and Huang and Franconi (1999), respectively.  The residential study uses parametric computer simulations of 112 single-family and 63 multi-family residential building prototypes to quantify the contributions of building components such as roofs, walls, windows, infiltration, outside air, lighting, equipment, and people to the aggregate heating and cooling loads in U.S. residential buildings; the commercial study does the same for aggregate commercial heating and cooling loads using computer simulations of 120 commercial building prototypes.
 
 The process for deriving residential and commercial thermal load components from these papers is as follows:    
 
@@ -59,6 +59,6 @@ The process for deriving residential and commercial thermal load components from
 4.)	 ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files contain final thermal loads components broken down by census division, AEO building type, and heating/cooling end use for further analysis.  
 
 # References: 
-Huang J, Hanford J, Yang F. (1999a). Residential heating and cooling loads component analysis (LBNL-44636).  Berkeley, CA: Lawrence Berkeley National Laboratory.  
+Huang J, Hanford J, Yang F. (1999). Residential heating and cooling loads component analysis (LBNL-44636).  Berkeley, CA: Lawrence Berkeley National Laboratory.  
 
-Huang J, Franconi E. (1999b). Commercial heating and cooling loads component analysis (LBNL-37208). Berkeley, CA: Lawrence Berkeley National Laboratory.  
+Huang J, Franconi E. (1999). Commercial heating and cooling loads component analysis (LBNL-37208). Berkeley, CA: Lawrence Berkeley National Laboratory.  
