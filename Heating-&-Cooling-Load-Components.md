@@ -40,7 +40,7 @@ The process for deriving residential and commercial thermal load components from
 
 * Results in supporting ‘Res_TLoads_Base.csv’ and ‘Com_TLoads_Base.csv’ files uploaded to GitHub.
 
-3.)	Condense .csv tables into final set of thermal load component data using an R script:
+3.)	Condense .csv tables into final set of thermal load components data using an R script:
 
 * R pseudocode:
 
