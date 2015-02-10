@@ -19,7 +19,7 @@ The process for deriving residential and commercial thermal load components from
 
     * Simulations cover all three AEO residential building types and nine U.S. census regions, for heating and     cooling end uses separately.
     * Baseline tables include unnecessary sub-groupings of residential thermal loads data, including by building vintage and for multiple cities within each census division.`
-    * Each simulated building type/location combination has an associated number of buildings in the U.S. stock reported with it for weighting purposed. ` 
+    * Each simulated building type/location combination has an associated number of buildings in the U.S. stock reported with it for weighting purposes. 
  
 * Commercial: Tables 18-23, pages 39-44. 
 
