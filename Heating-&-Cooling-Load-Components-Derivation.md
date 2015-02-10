@@ -53,8 +53,8 @@ The process for deriving residential and commercial thermal load components from
         * Missing “Other” commercial building type is floor area weighted combination of “Lodging”, “Large Office”, and “Warehouse” building types.
     1. Translate AIA climate zone geographical breakdowns to census division breakdowns (**_*commercial only_**):
         * Map U.S. commercial floor area in each AIA climate zone to floor area in each census division using Commercial Building Energy Consumption Survey (CBECS) raw data, available here.
-        * Conversion factors for mapping AIA climate zone to census division for both residential and commercial buildings are uploaded to GitHub in the files: ‘Res_Cdiv_Czone_ConvertTable_Final.txt’   ‘Com_Cdiv_Czone_ConvertTable_Final.txt’.  Note that residential data was drawn from the Residential Energy Consumption Survey (RECS) raw data.    
-    1. Write the finalized residential and commercial thermal load components tables to the ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files.     
+        * Conversion factors for mapping AIA climate zone to census division for both residential and commercial buildings are uploaded to GitHub in the files: ‘Res_Cdiv_Czone_ConvertTable_Final.txt’   ‘Com_Cdiv_Czone_ConvertTable_Final.txt’.  Note that residential data were drawn from the Residential Energy Consumption Survey (RECS) raw data.    
+    1. Write the finalized thermal load components table to a .txt file.     
 
 4.)	 ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files contain final thermal loads components broken down by census division, AEO building type, and heating/cooling end use for further analysis.  
 
