@@ -24,11 +24,8 @@ The process for deriving residential and commercial thermal load components from
 * Commercial: Tables 18-23, pages 39-44. 
 
     * Simulations cover nine of eleven AEO commercial building types and a city in each of the five AIA climate zones for heating and cooling end uses separately.  
-
     * Baseline tables include unnecessary sub-groupings of commercial thermal loads data, including by building vintage and in some cases by size classes that do not correspond to AEO (i.e. large/small retail).
-
     * Each simulated building type/location combination has an associated floor space square footage in the U.S. stock reported with it for weighting purposes.  
-
     * Mapping of commercial table building types to AEO building types:
         * Retail -> Merch./Service
         * Hotel -> Lodging
@@ -57,7 +54,7 @@ The process for deriving residential and commercial thermal load components from
     1. Translate AIA climate zone geographical breakdowns to census division breakdowns (**_*commercial only_**):
         * Map U.S. commercial floor area in each AIA climate zone to floor area in each census division using Commercial Building Energy Consumption Survey (CBECS) raw data, available here.
         * Conversion factors for mapping AIA climate zone to census division for both residential and commercial buildings are uploaded to GitHub in the files: ‘Res_Cdiv_Czone_ConvertTable_Final.txt’   ‘Com_Cdiv_Czone_ConvertTable_Final.txt’.  Note that residential data was drawn from the Residential Energy Consumption Survey (RECS) raw data.    
-* Write the finalized residential and commercial thermal load components tables to the ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files.     
+    1. Write the finalized residential and commercial thermal load components tables to the ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files.     
 
 4.)	 ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files contain final thermal loads components broken down by census division, AEO building type, and heating/cooling end use for further analysis.  
 
