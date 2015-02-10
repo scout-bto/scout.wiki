@@ -45,7 +45,7 @@ The process for deriving residential and commercial thermal load components from
 * R pseudocode:
 
     1. Import base .csv file.
-    1. Find subset of .csv rows associated with each unique combination of census/climate division, AEO building type, and heating or cooling end use.
+    1. Find subset of .csv rows associated with each unique combination of census division (_residential_) or climate division (_commercial_), AEO building type, and heating or cooling end use.
     1. For each subset of rows, calculate a weighted average of the thermal load components across all rows using the number of buildings (_residential_) or square footage floor space (_commercial_) associated with each row to establish weighting factors.
     1. Combine the thermal load components calculated for each unique combination of census/climate, AEO building type, and end use into a master table. 
     1. Calculate thermal load components for missing AEO building types using a weighted combination of similar and available AEO building types (**_*commercial only_**):
