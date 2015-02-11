@@ -1,4 +1,4 @@
-_This document describes the purpose and derivation of the ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files._
+_This post describes the purpose and derivation of the ‘Res_TLoads_Final.txt’ and ‘Com_TLoads_Final.txt’ files._
 # Overview:
 Measures evaluated by **name** yield savings on either the supply or the demand side of energy consumption.  As an example of the former, consider the replacement of electric heating and cooling equipment with a more efficient heat pump: in this case, the new heat pump reduces the amount of electricity needed to generate a fixed amount of heating/cooling to a building space.  As the absolute heating/cooling _load_ is unchanged, the measure’s energy savings come from the more efficient manner in which the heating/cooling is supplied.   
 
