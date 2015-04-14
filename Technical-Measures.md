@@ -6,5 +6,10 @@ As an example, lighting is an important building service. Residential buildings 
 
 # Attributes of a well-posed measure
 
+## Multi-component measures
+
+For coupled measures, where an innovation impacts multiple microsegments simultaneously, each technology should be specified in a separate measure, and the two or more related measures should be coupled together for staging purposes. (Add an example.)
 
 # Requirements for a complete measure
+
+
