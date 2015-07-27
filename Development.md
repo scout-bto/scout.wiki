@@ -1,6 +1,6 @@
 # Best practices
 
-The development of **name** involved, as much as possible, the implementation of what were identified as "best practices," from the programming languages used to the formatting of the code. The language below outlines these practices.
+The development of Scout involved, as much as possible, the implementation of what were identified as "best practices," from the programming languages used to the formatting of the code. The language below outlines these practices.
 
 * Use of open-source, well-established programming languages
 * Avoiding deprecated or end-of-life languages or versions of languages
